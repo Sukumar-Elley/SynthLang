@@ -1,6 +1,5 @@
 # Symbolic Scribe
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-blue?style=for-the-badge&logo=github)](https://github.com/ruvnet/SynthLang)
 [![Demo](https://img.shields.io/badge/Demo-Try_It_Now-success?style=for-the-badge&logo=vercel)](https://synthlang.fly.dev/)
 
 ![Symbolic Scribe Interface](public/screenshot.png)
