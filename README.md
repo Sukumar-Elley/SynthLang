@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Provenance and portfolio status:** This repository contains an imported copy of [ruvnet/SynthLang](https://github.com/ruvnet/SynthLang), as indicated by the original clone instructions and the [MIT license](LICENSE), which credits rUv. GitHub does not mark this repository as a fork, but that does not establish original authorship. The upstream project and its contributors retain their credit. This copy is a learning/reference repository, not a claim that Sukumar developed the original system. Any local contributions should be documented separately with their actual commits and test evidence.
+>
+> The demo, performance figures and security claims below are inherited upstream descriptions; they have not been independently verified for this copy. Prompt optimization quality and cost depend on the model and workload. API-backed usage can incur charges. Use synthetic inputs and avoid sending sensitive information to external model providers.
+
 # Symbolic Scribe
 
 [![Demo](https://img.shields.io/badge/Demo-Try_It_Now-success?style=for-the-badge&logo=vercel)](https://synthlang.fly.dev/)
